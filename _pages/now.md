@@ -2,7 +2,7 @@
 layout: page
 title: "What I'm Doing Right Now"
 permalink: /now
-last_modified_at: 2026-10-21
+last_modified_at: 2026-11-30
 last_modified_location: "Wisconsin"
 ---
 
@@ -10,31 +10,27 @@ Last updated on {{ page.last_modified_at | date: "%A, %B %d, %Y" }} from {{ page
 
 ## Currently
 
-- Experimenting building remote coding environments with both [Pi](https://pi.dev) and [OpenCode](https://opencode.ai), using models from [OpenCode](https://opencode.ai/go) and [OpenAI](https://openai.com/).
-- I am training for the [Madison Marathon](https://madisonmarathon.org/) in November.
+- Spending lots of time thinking deeply about how AI is accelerating software development and challenging us to re-examine al of our assumptions. Best-practices from the last two decades are no longer true. It's an incredibly exciting time to be in the industry.
+- Reading lots of books.
 
-## Things I'm Excited About
+## Recently
 
-- [Omarchy Quattro](https://omarchy.org/)
-- [Steam Machine](https://store.steampowered.com/sale/steammachine)
-- [The Legend of Zelda: Ocarina of Time (remake)](https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/)
+- I ran the 2026 Madison Marathon in November.
 
-## Projects
+## Things I recently enjoyed
 
-- Building [Olima](https://olimahq.com) and [Olipods](https://olipods.com).
-- [oliver - a jekyll theme](https://github.com/dcchambers/oliver) - a new design for my personal website.
+- The [Robert Caro interview on the Dwarkesh Podcast](https://www.dwarkesh.com/p/robert-caro).
 
 ## Reading
 
 I often find myself reading too many books at once.
 
-Check out my [my profile on StoryGraph](https://app.thestorygraph.com/profile/dcchambers) or [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-chambers).
+Check out my [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-chambers).
 
 ### Currently Reading
 
 - [The Count of Monte Cristo (Robin Buss translation)](https://bookshop.org/p/books/the-count-of-monte-cristo-alexandre-dumas/a48983a5b7db9e1f)
-- [Blood Over Bright Haven](https://bookshop.org/p/books/blood-over-bright-haven-a-novel-m-l-wang/bf1a42d91c007c39)
-- [The Fisherman](https://bookshop.org/p/books/the-fisherman-john-langan/5068679d02a6820d)
+- [A Wrinkle in Time](https://bookshop.org/p/books/a-wrinkle-in-time-newbery-medal-winner-madeleine-l-engle/ca76ed67c65aa25b)
 
 ### Books I read this year
 
@@ -72,6 +68,15 @@ Check out my [my profile on StoryGraph](https://app.thestorygraph.com/profile/dc
 - [King Sorrow](https://bookshop.org/p/books/king-sorrow-joe-hill/d8827ca425d05b4a) (Audiobook while running)
 - [Mistborn: The Final Empire](https://bookshop.org/p/books/mistborn-the-final-empire-brandon-sanderson/b0740ffce395e5df) (Buddy read with LeeAnn)
 - [Recursion](https://bookshop.org/p/books/recursi-n-spanish-edition-recursion-blake-crouch/aa8ba97e40efd613)
+
+#### October
+
+- [The Fisherman](https://bookshop.org/p/books/the-fisherman-john-langan/5068679d02a6820d)
+
+#### November
+
+- [Blood Over Bright Haven](https://bookshop.org/p/books/blood-over-bright-haven-a-novel-m-l-wang/bf1a42d91c007c39)
+- [Angel Down](https://bookshop.org/p/books/angel-down-daniel-kraus/499273f850cada7b)
 
 ---
 
