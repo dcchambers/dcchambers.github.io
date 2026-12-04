@@ -1,6 +1,7 @@
 name: Sync now page to omg.lol
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
