@@ -2,7 +2,7 @@
 layout: page
 title: "What I'm Doing Right Now"
 permalink: /now
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 last_modified_location: "Wisconsin"
 ---
 
@@ -30,7 +30,6 @@ Check out my [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-cha
 ### Currently Reading
 
 - [The Count of Monte Cristo (Robin Buss translation)](https://bookshop.org/p/books/the-count-of-monte-cristo-alexandre-dumas/a48983a5b7db9e1f)
-- [The Correspondant](https://bookshop.org/p/books/the-correspondent-a-novel-virginia-evans/87852b9a3587f7c2)
 
 ### Books I read this year
 
@@ -81,6 +80,7 @@ Check out my [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-cha
 #### December
 
 - [A Wrinkle in Time](https://bookshop.org/p/books/a-wrinkle-in-time-newbery-medal-winner-madeleine-l-engle/ca76ed67c65aa25b)
+- [The Correspondant](https://bookshop.org/p/books/the-correspondent-a-novel-virginia-evans/87852b9a3587f7c2)
 
 ---
 
