@@ -2,7 +2,7 @@
 layout: page
 title: "What I'm Doing Right Now"
 permalink: /now
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 last_modified_location: "Wisconsin"
 ---
 
@@ -29,7 +29,7 @@ Check out my [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-cha
 
 ### Currently Reading
 
-- [The Count of Monte Cristo (Robin Buss translation)](https://bookshop.org/p/books/the-count-of-monte-cristo-alexandre-dumas/a48983a5b7db9e1f)
+- [Red Rising](https://bookshop.org/p/books/red-rising-pierce-brown/b6c32560ae828f3f)
 
 ### Books I read this year
 
@@ -81,6 +81,9 @@ Check out my [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-cha
 
 - [A Wrinkle in Time](https://bookshop.org/p/books/a-wrinkle-in-time-newbery-medal-winner-madeleine-l-engle/ca76ed67c65aa25b)
 - [The Correspondant](https://bookshop.org/p/books/the-correspondent-a-novel-virginia-evans/87852b9a3587f7c2)
+- [The Count of Monte Cristo (Robin Buss translation)](https://bookshop.org/p/books/the-count-of-monte-cristo-alexandre-dumas/a48983a5b7db9e1f)
+  - I finished this in December, althrough I started it on January 1 and read it slowly throughout the year, a few chapters a month. This book was originally published serially, and I think it is best read that way as well. Just don't wait too long between sessions that you forget who everyone!
+- [Startupland Redux](https://bookshop.org/p/books/startupland-redux/7a88f812ea578a6f)
 
 ---
 
