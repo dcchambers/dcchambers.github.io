@@ -2,7 +2,7 @@
 layout: page
 title: "What I'm Doing Right Now"
 permalink: /now
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 last_modified_location: "Wisconsin"
 ---
 
@@ -30,6 +30,7 @@ Check out my [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-cha
 ### Currently Reading
 
 - [Red Rising](https://bookshop.org/p/books/red-rising-pierce-brown/b6c32560ae828f3f)
+- [Lonesome Dove](https://bookshop.org/p/books/lonesome-dove-a-novel-larry-mcmurtry/f986a0857f3eba28)
 
 ### Books I read this year
 
