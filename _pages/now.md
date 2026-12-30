@@ -2,7 +2,7 @@
 layout: page
 title: "What I'm Doing Right Now"
 permalink: /now
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-29
 last_modified_location: "Wisconsin"
 ---
 
@@ -10,8 +10,8 @@ Last updated on {{ page.last_modified_at | date: "%A, %B %d, %Y" }} from {{ page
 
 ## Currently
 
-- Spending lots of time thinking deeply about how AI is accelerating software development and challenging us to re-examine al of our assumptions. Best-practices from the last two decades are no longer true. It's an incredibly exciting time to be in the industry.
-- Reading lots of books.
+- Spending lots of time thinking deeply about how AI is accelerating software development and challenging us to re-examine all assumptions about the practice of software engineering. Best-practices from the last two decades are no longer true. It's an incredibly exciting time to be in the industry.
+- Enjoying some time off at the end of the year - playing with my kids, reading a lot, and fixing things around the house I've been putting off for months.
 
 ## Recently
 
@@ -29,7 +29,6 @@ Check out my [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-cha
 
 ### Currently Reading
 
-- [Red Rising](https://bookshop.org/p/books/red-rising-pierce-brown/b6c32560ae828f3f)
 - [Lonesome Dove](https://bookshop.org/p/books/lonesome-dove-a-novel-larry-mcmurtry/f986a0857f3eba28)
 
 ### Books I read this year
@@ -85,6 +84,10 @@ Check out my [Goodreads](https://www.goodreads.com/user/show/44353038-dakota-cha
 - [The Count of Monte Cristo (Robin Buss translation)](https://bookshop.org/p/books/the-count-of-monte-cristo-alexandre-dumas/a48983a5b7db9e1f)
   - I finished this in December, althrough I started it on January 1 and read it slowly throughout the year, a few chapters a month. This book was originally published serially, and I think it is best read that way as well. Just don't wait too long between sessions that you forget who everyone!
 - [Startupland Redux](https://bookshop.org/p/books/startupland-redux/7a88f812ea578a6f)
+- [Red Rising](https://bookshop.org/p/books/red-rising-pierce-brown/b6c32560ae828f3f)
+- [A Christmas Carol](https://bookshop.org/p/books/a-christmas-carol-and-other-christmas-books-introduction-by-margaret-atwood-charles-dickens/7a2fb860dce1f5a3)
+- [Everything is Tuberculosis](https://bookshop.org/p/books/everything-is-tuberculosis-signed-edition-the-history-and-persistence-of-our-deadliest-infection-john-green/57e35f61394b6daf)
+- [Threshing Day](https://bookshop.org/p/books/threshing-day-wing-and-claw-collection-rebecca-yarros/61e953695de30768)
 
 ---
 
