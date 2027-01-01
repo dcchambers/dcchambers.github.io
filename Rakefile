@@ -119,7 +119,7 @@ namespace :now do
 
       {last-updated}
 
-      This page is a mirror of my `/now` page at https://chambers.io/now
+      This page is a mirror of my `/now` page at https://dcchambers.github.io/now
 
       --- Now ---
     MARKDOWN

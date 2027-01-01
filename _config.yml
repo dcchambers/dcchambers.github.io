@@ -14,12 +14,12 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 locale: "en-US"
-title: "chambers.io"
+title: "dcchambers.github.io"
 email: dakotachambers@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Technical writing and miscellaneous thoughts on software development and devops.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://chambers.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://dcchambers.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: dakotachambers
 github_username: dcchambers
 

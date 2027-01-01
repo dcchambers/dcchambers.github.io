@@ -1,6 +1,6 @@
-# chambers.io
+# dcchambers.github.io
 
-[chambers.io][] - my website powered by [Jekyll][] and the [Minimal Mistakes][] theme.
+[dcchambers.github.io][] - my website powered by [Jekyll][] and the [Minimal Mistakes][] theme.
 
 ## Build/Run Locally
 
@@ -8,7 +8,7 @@
 
 `bundle exec jekyll serve`
 
-[chambers.io]: https://chambers.io
+[dcchambers.github.io]: https://dcchambers.github.io
 [Jekyll]: https://jekyllrb.com/
 [Minimal Mistakes]: https://github.com/mmistakes/minimal-mistakes
 
