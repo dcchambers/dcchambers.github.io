@@ -2,7 +2,7 @@ main:
   - title: "About"
     url: "/about"
   - title: "Blog"
-    url: "/blog"
+    url: "/posts"
   - title: "Linkblog"
     url: "/linkblog"
   - title: "Lists"

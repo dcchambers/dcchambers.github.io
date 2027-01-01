@@ -1,6 +1,6 @@
 ---
 title: "All Blog Posts"
-permalink: /blog
+permalink: /posts
 layout: page
 ---
 

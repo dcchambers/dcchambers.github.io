@@ -88,6 +88,12 @@ defaults:
       share: # true
       related: # true
       show_date: true
+  # blog posts use /posts/ to avoid colliding with the new blog's GitHub Pages project site at /blog/
+  - scope:
+      path: "blog/_posts"
+      type: posts
+    values:
+      permalink: /posts/:year/:month/:day/:title:output_ext
 
 # Giscus Comments
 repository: dcchambers/dcchambers.github.io
