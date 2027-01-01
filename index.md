@@ -2,6 +2,8 @@
 layout: page
 ---
 
+⚠️ This is an **archived version** of my old website. The [new blog](https://github.com/dcchambers/blog) is running at [chambers.io](https://chambers.io).
+
 {{ site.author.bio }}
 
 ## Recent Posts

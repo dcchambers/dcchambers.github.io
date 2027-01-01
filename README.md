@@ -1,6 +1,6 @@
 # dcchambers.github.io
 
-[dcchambers.github.io][] - my website powered by [Jekyll][] and the [Minimal Mistakes][] theme.
+⚠️ This is an **archived version** of my old website. The [new blog](https://github.com/dcchambers/blog) is running at [chambers.io](https://chambers.io).
 
 ## Build/Run Locally
 
